@@ -1,0 +1,67 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-108f494dadca4238.js",
+      "static/chunks/38cfe05e-73900e5b7a436eaa.js",
+      "static/chunks/603-db0b3e0fbe241c7d.js",
+      "static/chunks/main-app-bc598293ff5e9274.js",
+      "static/chunks/app/_not-found/page-458fbfa18cbb2efd.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-108f494dadca4238.js",
+      "static/chunks/38cfe05e-73900e5b7a436eaa.js",
+      "static/chunks/603-db0b3e0fbe241c7d.js",
+      "static/chunks/main-app-bc598293ff5e9274.js",
+      "static/css/4984f1b072372594.css",
+      "static/chunks/80-84ca728342a4ca98.js",
+      "static/chunks/app/layout-a7d13e7afe0547da.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-108f494dadca4238.js",
+      "static/chunks/38cfe05e-73900e5b7a436eaa.js",
+      "static/chunks/603-db0b3e0fbe241c7d.js",
+      "static/chunks/main-app-bc598293ff5e9274.js",
+      "static/chunks/584bde89-275208ec6fb07fca.js",
+      "static/chunks/965-436f30285e3d5a8a.js",
+      "static/chunks/638-cb42d825f482133a.js",
+      "static/chunks/app/page-484c21709155fe0d.js"
+    ],
+    "/contact/page": [
+      "static/chunks/webpack-108f494dadca4238.js",
+      "static/chunks/38cfe05e-73900e5b7a436eaa.js",
+      "static/chunks/603-db0b3e0fbe241c7d.js",
+      "static/chunks/main-app-bc598293ff5e9274.js",
+      "static/chunks/965-436f30285e3d5a8a.js",
+      "static/chunks/891-2919aacde7ce8a0c.js",
+      "static/chunks/80-84ca728342a4ca98.js",
+      "static/chunks/230-e8b404e1764658d1.js",
+      "static/chunks/app/contact/page-82f7c6b69fea6453.js"
+    ],
+    "/table-booking/page": [
+      "static/chunks/webpack-108f494dadca4238.js",
+      "static/chunks/38cfe05e-73900e5b7a436eaa.js",
+      "static/chunks/603-db0b3e0fbe241c7d.js",
+      "static/chunks/main-app-bc598293ff5e9274.js",
+      "static/chunks/965-436f30285e3d5a8a.js",
+      "static/chunks/app/table-booking/page-1b94f9b84f397b45.js"
+    ],
+    "/our-story/page": [
+      "static/chunks/webpack-108f494dadca4238.js",
+      "static/chunks/38cfe05e-73900e5b7a436eaa.js",
+      "static/chunks/603-db0b3e0fbe241c7d.js",
+      "static/chunks/main-app-bc598293ff5e9274.js",
+      "static/chunks/965-436f30285e3d5a8a.js",
+      "static/chunks/891-2919aacde7ce8a0c.js",
+      "static/chunks/10-e42e3e73819e22e2.js",
+      "static/chunks/app/our-story/page-8fcf8dfdfc83e6f3.js"
+    ],
+    "/gift-card/page": [
+      "static/chunks/webpack-108f494dadca4238.js",
+      "static/chunks/38cfe05e-73900e5b7a436eaa.js",
+      "static/chunks/603-db0b3e0fbe241c7d.js",
+      "static/chunks/main-app-bc598293ff5e9274.js",
+      "static/chunks/965-436f30285e3d5a8a.js",
+      "static/chunks/app/gift-card/page-1b94f9b84f397b45.js"
+    ]
+  }
+}
